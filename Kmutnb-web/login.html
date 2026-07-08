@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMUTNB Login</title>
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --secondary: #f9a826;
+            --background: #f4f8ff;
+            --text: #112240;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+
+        .login-wrapper {
+            width: min(420px, 100%);
+            background: white;
+            border-radius: 22px;
+            box-shadow: 0 20px 50px rgba(17, 34, 64, 0.1);
+            overflow: hidden;
+        }
+
+        .login-header {
+            background: linear-gradient(135deg, var(--primary), #1d5fa2);
+            color: white;
+            padding: 32px 24px;
+            text-align: center;
+        }
+
+        .login-header h1 {
+            font-size: 1.9rem;
+            margin-bottom: 10px;
+        }
+
+        .login-header p {
+            opacity: 0.88;
+        }
+
+        .login-body {
+            padding: 28px 24px 32px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: 14px;
+            border: 1px solid #d7e2f0;
+            font-size: 1rem;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 14px 16px;
+            border: none;
+            border-radius: 14px;
+            background: var(--primary);
+            color: white;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .hint {
+            margin-top: 20px;
+            text-align: center;
+            color: #4b5b7a;
+        }
+
+        .hint a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="login-header">
+            <h1>KMUTNB Login</h1>
+            <p>Sign in to access your student dashboard and campus resources.</p>
+        </div>
+        <div class="login-body">
+            <form>
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn">Log In</button>
+            </form>
+            <div class="hint">
+                <p>Need help? <a href="about.html">Contact admissions</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
