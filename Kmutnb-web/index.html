@@ -3,9 +3,313 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>KMUTNB | Future Starts Here</title>
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --secondary: #f9a826;
+            --dark: #112240;
+            --light: #f8fafc;
+            --text: #23395b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1120px, 92%);
+            margin: 0 auto;
+        }
+
+        header {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+        }
+
+        .logo {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            color: var(--dark);
+            font-weight: 600;
+        }
+
+        .hero {
+            padding: 80px 0 60px;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            color: var(--dark);
+            margin-bottom: 16px;
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            margin-bottom: 24px;
+            color: #4b5b7a;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            border-radius: 999px;
+            font-weight: 700;
+            transition: transform 0.2s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            border: 1px solid #dbe7f2;
+        }
+
+        .hero-card {
+            background: linear-gradient(145deg, var(--primary), #1d5fa2);
+            border-radius: 24px;
+            padding: 28px;
+            color: white;
+            box-shadow: 0 20px 50px rgba(15, 76, 129, 0.25);
+        }
+
+        .hero-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+
+        .hero-card ul {
+            list-style: none;
+            margin-top: 16px;
+        }
+
+        .hero-card li {
+            margin-bottom: 8px;
+            padding-left: 18px;
+            position: relative;
+        }
+
+        .hero-card li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+        }
+
+        .section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .section-title h2 {
+            color: var(--dark);
+            font-size: 1.9rem;
+            margin-bottom: 8px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: 0 8px 30px rgba(17, 34, 64, 0.06);
+        }
+
+        .card h3 {
+            margin-bottom: 8px;
+            color: var(--dark);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-top: 18px;
+        }
+
+        .stat {
+            text-align: center;
+            padding: 18px;
+            background: #f4f8ff;
+            border-radius: 14px;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 1.4rem;
+            color: var(--primary);
+        }
+
+        footer {
+            padding: 28px 0 40px;
+            text-align: center;
+            color: #64748b;
+        }
+
+        @media (max-width: 800px) {
+            .hero,
+            .grid,
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
 </head>
 <body>
-    
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">KMUTNB</a>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#programs">Programs</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div>
+                <h1>Explore innovation, engineering, and future-ready learning.</h1>
+                <p>King Mongkut's University of Technology North Bangkok empowers students to build real-world skills through education, research, and technology-driven opportunities.</p>
+                <div class="btn-group">
+                    <a href="#programs" class="btn btn-primary">Discover Programs</a>
+                    <a href="#contact" class="btn btn-secondary">Apply Now</a>
+                </div>
+                <div class="stats">
+                    <div class="stat"><strong>40+</strong><span>Programs</span></div>
+                    <div class="stat"><strong>20k+</strong><span>Students</span></div>
+                    <div class="stat"><strong>300+</strong><span>Research Projects</span></div>
+                    <div class="stat"><strong>95%</strong><span>Employment Rate</span></div>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <h3>Why KMUTNB?</h3>
+                <p>Choose a university where creativity meets technology and learning grows with purpose.</p>
+                <ul>
+                    <li>World-class engineering and technology programs</li>
+                    <li>Strong industry partnerships</li>
+                    <li>Modern campus and innovation-centered learning</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Shaping the next generation</h2>
+                    <p>KMUTNB is committed to excellence in teaching, research, and community impact.</p>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Academic Excellence</h3>
+                        <p>High-quality education delivered by experienced faculty and strong academic support systems.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Innovation Hub</h3>
+                        <p>Students work on practical solutions that support smart industries and sustainable growth.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Global Opportunity</h3>
+                        <p>Collaborations and exchange programs prepare students for international careers.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="programs" class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Popular Fields of Study</h2>
+                    <p>Choose from programs designed for tomorrow's challenges.</p>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Computer Engineering</h3>
+                        <p>Build smart systems, software, and connected technologies.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Industrial Design</h3>
+                        <p>Turn ideas into functional products and creative experiences.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Business & Management</h3>
+                        <p>Develop leadership skills for modern organizations and startups.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <p>Contact the admissions office to learn more about KMUTNB.</p>
+        </div>
+    </footer>
 </body>
 </html>
